@@ -43,11 +43,9 @@ A user must contact the administrator and request a client ID and secret for his
 |Response|
 |access_token|String||
 
-## Get CMTE Score
+# Get CMTE Score
 
-# Acquire a refreshed access token
-
-|API name|Refresh|
+|API name|CMTE|
 |---------|---------|
 |Method|GET|
 |URL|```{BASE_URL}/api/members/<member_id>/cmte/scores```|
