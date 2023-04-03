@@ -53,6 +53,7 @@ A user must contact the administrator and request a client ID and secret for his
 |Header|
 |Content type| application/json|||
 |Authorization|String|Yes|Bearer {refresh_token}|
+|Parameters||||
 |member_id|String|Yes||
 |type|String|No|'total' for all scores and 'valid' for only valid scores: default='valid'|
 |Response|
