@@ -1,5 +1,3 @@
-# API Document
-
 ## Base URL
 
 ```
